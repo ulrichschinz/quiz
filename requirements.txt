@@ -9,7 +9,7 @@ alembic==1.14.0
 jinja2==3.1.6
 python-multipart==0.0.34
 itsdangerous==2.2.0
-httpx==0.28.1
+httpx==0.29.0
 python-dotenv==1.2.4
 # Transitive, pinned to patched releases (SEC-012, OSV advisories):
 anyio==4.16.0
